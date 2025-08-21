@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/312104723618775236/6b9313e237dd4013b9c54b17b577e5c2/artifacts
+end_time: 1755773630045
+entry_point_name: ''
+experiment_id: '312104723618775236'
+lifecycle_stage: active
+run_id: 6b9313e237dd4013b9c54b17b577e5c2
+run_name: delicate-hog-192
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755773620430
+status: 3
+tags: []
+user_id: asus

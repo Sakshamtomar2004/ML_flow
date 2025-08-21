@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/312104723618775236/50a940c79b2440eaa5d821fa3ffee7f6/artifacts
+end_time: 1755773488467
+entry_point_name: ''
+experiment_id: '312104723618775236'
+lifecycle_stage: active
+run_id: 50a940c79b2440eaa5d821fa3ffee7f6
+run_name: righteous-gull-604
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755773475872
+status: 3
+tags: []
+user_id: asus

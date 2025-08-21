@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/884747867054468887/39a4dc1ed8224e23851aa1cfdc916760/artifacts
+end_time: 1755774540875
+entry_point_name: ''
+experiment_id: '884747867054468887'
+lifecycle_stage: active
+run_id: 39a4dc1ed8224e23851aa1cfdc916760
+run_name: persistent-grouse-87
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755774530804
+status: 3
+tags: []
+user_id: asus
